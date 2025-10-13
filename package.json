@@ -29,6 +29,6 @@
   },
   "dependencies": {
     "screenfull": "^4.0.0",
-    "validator": "10.4.0"
+    "validator": "13.15.15"
   }
 }
